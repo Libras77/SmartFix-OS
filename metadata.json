@@ -1,0 +1,7 @@
+{
+  "name": "SmartFix OS",
+  "description": "Sistema de gestão completo para assistência técnica de celulares, focado em ordens de serviço, manutenção e diagnósticos assistidos por IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
